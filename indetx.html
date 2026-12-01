@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Voddic Connect – One Scan. Every Hotel Service.</title>
-<meta name="description" content="Voddic Connect links hotel guests to reception, housekeeping, emergency help and more with one QR scan, no app install. Hotels manage rooms, staff and alerts from one dashboard.">
+<meta name="description" content="Voddic Connect gives hotel guests chat, voice notes, free in-app calls, menu ordering and emergency help with one QR scan, no app install. Hotels manage rooms, staff and guests from one dashboard.">
 <meta name="theme-color" content="#0b1426">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFA000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z'/%3E%3C/svg%3E">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
@@ -135,6 +135,26 @@ button.ol{background:none;font:700 1rem var(--f);cursor:pointer}
 .thx{text-align:center;padding:20px 0}.thx .big{font-size:3rem}.thx h3{margin:10px 0;padding:0}.thx p{color:var(--gray);line-height:1.6}.tst{background:rgba(255,160,0,.1);border:1px solid rgba(255,160,0,.3);border-radius:10px;padding:10px 12px;font-size:.78rem;margin-top:14px;color:#ffd180;text-align:left}
 .spn{width:18px;height:18px;border:3px solid rgba(0,0,0,.25);border-top-color:#1a1200;border-radius:50%;animation:rot .7s linear infinite;margin-right:8px;display:inline-block;vertical-align:middle}@keyframes rot{to{transform:rotate(360deg)}}
 @media(max-width:560px){.fg{grid-template-columns:minmax(0,1fr)}.mc{padding:24px 16px}}
+.vw{display:flex;justify-content:center}.vph{width:min(320px,80vw);padding:8px;border-color:rgba(53,208,127,.4);box-shadow:0 40px 90px rgba(0,0,0,.6),0 0 60px rgba(53,208,127,.14)}
+.vph video{display:block;width:100%;aspect-ratio:9/16;border-radius:27px;background:#000;object-fit:cover}
+.vcap{font-size:.78rem;color:var(--gray);margin-top:14px;text-align:center;max-width:320px;line-height:1.5}
+.cm{align-items:center}
+.bn{display:grid;gap:14px}.bn>div{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:18px 20px;transition:.3s}.bn>div:hover{border-color:rgba(255,160,0,.35)}
+.bn i{flex:none;width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-style:normal;font-size:1.35rem;background:rgba(77,141,255,.12)}
+.bn h3{font-size:1rem;margin-bottom:4px}.bn p{font-size:.88rem;color:var(--gray);line-height:1.6}.bn b{color:#dbe3f1}
+.bind{margin-top:34px;display:flex;gap:18px;align-items:flex-start;background:linear-gradient(135deg,rgba(53,208,127,.09),rgba(77,141,255,.07));border:1px solid rgba(53,208,127,.32);border-radius:18px;padding:22px 24px}
+.bind i{flex:none;font-style:normal;font-size:1.8rem}.bind h3{font-size:1.1rem;margin-bottom:6px}.bind p{color:#c3cde0;line-height:1.7;font-size:.92rem}
+.cs .hd2{background:#0f1730;padding:10px 14px;display:flex;align-items:center;gap:10px;border-bottom:1px solid rgba(255,255,255,.08);flex:none}
+.cs .av2{width:34px;height:34px;border-radius:50%;background:#14213d;border:1px solid rgba(201,164,92,.5);display:grid;place-items:center;font-size:15px}
+.cs .hd2 b{display:block;font-size:13px}.cs .hd2 small{color:var(--green);font-size:10.5px}.cs .cb{margin-left:auto;width:34px;height:34px;border-radius:50%;background:#1f7a46;display:grid;place-items:center;font-size:15px}
+.cs .msgs{flex:1;display:flex;flex-direction:column;gap:9px;padding:14px 12px;overflow:hidden}
+.cs .bb{max-width:82%;padding:9px 12px;border-radius:14px;font-size:12.5px;line-height:1.45;opacity:0;transform:translateY(10px);transition:opacity .4s,transform .4s}.cs .bb.on{opacity:1;transform:none}
+.cs .g{align-self:flex-end;background:#c9a45c;color:#1a1200;border-bottom-right-radius:4px}.cs .hh{align-self:flex-start;background:#1a2540;border-bottom-left-radius:4px}
+.cs .vn{display:flex;align-items:center;gap:8px;min-width:150px}.cs .vn u{text-decoration:none;font-size:11px}.cs .wv2{display:flex;gap:2px;align-items:center;height:18px;flex:1}.cs .wv2 s{display:block;width:3px;background:#1a1200;border-radius:2px;opacity:.75;text-decoration:none}
+.cs .oc{align-self:stretch;background:#151c30;border:1px solid rgba(201,164,92,.4);border-radius:14px;padding:10px 12px;font-size:12px;opacity:0;transform:translateY(10px);transition:opacity .4s,transform .4s}.cs .oc.on{opacity:1;transform:none}.cs .oc b{display:block;color:#d9b878;margin-bottom:2px}.cs .oc span{color:#a9b6cc}
+.cs .cc{align-self:stretch;background:#143d2a;border:1px solid rgba(53,208,127,.5);border-radius:14px;padding:11px 12px;font-size:12px;display:flex;gap:10px;align-items:center;opacity:0;transform:translateY(10px);transition:opacity .4s,transform .4s}.cs .cc.on{opacity:1;transform:none}.cs .cc em{font-style:normal;font-size:20px;animation:pl 1.2s infinite}.cs .cc small{display:block;color:#9fe3bf;font-size:10.5px}
+.cs .inb{flex:none;margin:0 12px 12px;border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:9px 14px;color:#6d7a93;font-size:12px;display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.03)}
+@media(max-width:560px){.bind{flex-direction:column;gap:10px}}
 html{overflow-x:clip}
 </style>
 </head>
@@ -146,14 +166,22 @@ html{overflow-x:clip}
 <section class="hero"><div style="position:relative;z-index:1">
 <div class="eye">Hotel digital assistance</div>
 <h1>One Scan.<br><span class="a">Every Service.</span><br><span class="g">No App.</span></h1>
-<p class="sub">Voddic Connect puts reception, housekeeping and emergency help on a QR code in every room. Guests just scan. Your team manages rooms, staff and alerts from one dashboard.</p>
-<div class="pills"><div class="pill"><i style="background:var(--green)"></i>No app install</div><div class="pill"><i style="background:var(--amber)"></i>QR code in every room</div><div class="pill"><i style="background:var(--red)"></i>Emergency alerts</div><div class="pill"><i style="background:var(--blue)"></i>Your hotel’s branding</div></div>
+<p class="sub">Voddic Connect puts chat, voice notes, in-app calls, menu ordering and emergency help behind a QR code in every room. Guests just scan. Your team answers from one dashboard.</p>
+<div class="pills"><div class="pill"><i style="background:var(--green)"></i>No app install</div><div class="pill"><i style="background:var(--amber)"></i>QR code in every room</div><div class="pill"><i style="background:var(--red)"></i>Emergency alerts</div><div class="pill"><i style="background:var(--blue)"></i>Chat, voice &amp; calls</div><div class="pill"><i style="background:var(--blue)"></i>Your hotel’s branding</div></div>
 <div class="cta"><a class="dl" data-link="register" href="https://connect.voddic.com.ng/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13M9 21v-6h6v6"/></svg>Register Your Hotel</a><a class="ol" data-link="directory" href="https://connect.voddic.com.ng/">🔎 Find a Hotel</a></div>
-<p class="meta">Guests need no account · Works in any phone browser · Built by Voddic LTD.</p>
+<p class="meta">Guests need no account · Works in any phone browser · Built by Voddic LTD</p>
 <div class="cta" style="margin-top:18px"><button type="button" class="ol ea" data-early aria-haspopup="dialog">🚀 Early Access</button></div></div>
 <div class="hp" aria-hidden="true"><div class="ph l"><div class="im s-dash"></div></div><div class="ph r"><div class="im s-qr"></div></div><div class="ph m"><div class="im s-dir"></div></div></div></section>
 
-<div class="stats"><div class="stat rv"><b>0</b><small>APP INSTALLS FOR GUESTS</small></div><div class="stat rv"><b>1</b><small>QR CODE PER ROOM</small></div><div class="stat rv"><b>Live</b><small>ROOM AVAILABILITY</small></div><div class="stat rv"><b>1 tap</b><small>TO CALL RECEPTION</small></div></div>
+<div class="stats"><div class="stat rv"><b>0</b><small>APP INSTALLS FOR GUESTS</small></div><div class="stat rv"><b>1</b><small>QR CODE PER ROOM</small></div><div class="stat rv"><b>Live</b><small>ROOM AVAILABILITY</small></div><div class="stat rv"><b>Free</b><small>IN-APP CALLS, NO AIRTIME</small></div></div>
+
+<!-- VIDEO -->
+<section class="alt" id="watch"><div class="in"><div class="hw"><div><div class="lbl">See it in action</div><h2 class="ttl">From a room scan to a ready team.</h2>
+<p class="sub">Watch a guest scan the card in their room, then see how your hotel sets up rooms, QR cards, staff and promotions. It plays silently, tap the speaker icon for sound.</p>
+<ul class="cl"><li>A guest scans the QR card in the room</li><li>Your dashboard shows rooms, guests and emergencies</li><li>Print a QR card for every room</li><li>Add staff and mark emergency responders</li><li>Send offers and get found in the guest directory</li></ul>
+<div class="cta"><a class="dl" data-link="register" href="https://connect.voddic.com.ng/">Register Your Hotel</a><button type="button" class="ol ea" data-early aria-haspopup="dialog">🚀 Early Access</button></div></div>
+<div class="vw"><div><div class="ph vph"><video id="vid" controls muted loop playsinline preload="metadata" poster="assets/video/poster.jpg" aria-label="Voddic Connect overview video, 44 seconds"><source src="assets/video/voddic-connect-full.mp4" type="video/mp4">Your browser can’t play this video. <a href="assets/video/voddic-connect-full.mp4">Download it</a>.</video></div>
+<p class="vcap">overview: a guest scans a room’s QR card, then a tour of the hotel dashboard.</p></div></div></div></div></section>
 
 <!-- PURPOSE -->
 <section id="purpose"><div class="in"><div class="c"><div class="lbl">What is Voddic Connect?</div><h2 class="ttl">A front desk in every guest’s pocket.</h2>
@@ -163,6 +191,28 @@ html{overflow-x:clip}
 <div class="cd rv"><div class="ci" style="background:rgba(229,57,53,.14)">🚨</div><h3>Staff respond faster</h3><p>Emergencies and service requests reach your team’s dashboard right away, with the room number attached and emergency responders flagged.</p></div>
 <div class="cd rv"><div class="ci" style="background:rgba(53,208,127,.14)">🏨</div><h3>Hotels stay in control</h3><p>Manage rooms, prices, staff, departments and promotions from one place, with your hotel’s name and branding on everything guests see.</p></div></div>
 <div class="banner rv"><img src="assets/shots/hotel-room.jpg" alt="A hotel room with warm cove lighting and a bowl of fruit on the table" loading="lazy" width="550" height="413"><div><h3>Your hotel, one scan away.</h3><p>Guests also find participating hotels in the Voddic Connect directory, check which rooms are free and call reception directly.</p></div></div></div></section>
+
+<!-- COMMUNICATION -->
+<section id="connect"><div class="in"><div class="c"><div class="lbl">Talk to your guests</div><h2 class="ttl">Chat, voice, calls and orders.<br><span class="a">All from one scan.</span></h2>
+<p class="sub">Guests don’t need to find a phone number, walk to reception or install anything. Everything they need to reach your team lives behind the QR card in their room.</p></div>
+<div class="hw cm" style="margin-top:44px"><div class="bn">
+<div class="rv"><i>💬</i><div><h3>Complete chat system</h3><p><b>Guests:</b> message reception from the room, any time. <b>Hotel:</b> reply from the dashboard, with the guest’s room already attached.</p></div></div>
+<div class="rv"><i>🎙️</i><div><h3>Voice notes</h3><p><b>Guests:</b> tap and talk instead of typing. <b>Hotel:</b> hear exactly what’s needed, so fewer misunderstandings.</p></div></div>
+<div class="rv"><i>📞</i><div><h3>In-app calls, no airtime</h3><p><b>Guests:</b> call reception inside the app, like a WhatsApp call, without spending airtime. <b>Hotel:</b> answer without giving out extension numbers.</p></div></div>
+<div class="rv"><i>🍽️</i><div><h3>Menu ordering</h3><p><b>Guests:</b> browse the menu and order to their room. <b>Hotel:</b> receive clear orders with the room number, with no mix-ups over the phone.</p></div></div>
+<div class="rv"><i>🚨</i><div><h3>Emergency button</h3><p><b>Guests:</b> one button for urgent help. <b>Hotel:</b> your emergency responders are alerted right away.</p></div></div></div>
+<div class="vw"><div class="ph sim cs" aria-label="Animated example of a guest chatting, sending a voice note, ordering food and calling reception"><div class="scr" id="cs"><div style="display:flex;flex-direction:column;height:100%">
+<div class="sb"><span>8:15</span><span>4G ▮▮▮</span></div>
+<div class="hd2"><span class="av2">🛎</span><div><b>Reception · Room 205</b><small>● Online</small></div><span class="cb">📞</span></div>
+<div class="msgs">
+<div class="bb g" data-s>Hello, could I get extra towels please?</div>
+<div class="bb hh" data-s>Of course! Housekeeping is on the way to Room 205.</div>
+<div class="bb g" data-s><div class="vn"><u>▶</u><span class="wv2"><s style="height:6px"></s><s style="height:12px"></s><s style="height:16px"></s><s style="height:9px"></s><s style="height:14px"></s><s style="height:7px"></s><s style="height:15px"></s><s style="height:10px"></s><s style="height:5px"></s><s style="height:12px"></s></span><u>0:07</u></div></div>
+<div class="oc" data-s><b>🍽 Order sent · Room 205</b><span>1 × Jollof rice &amp; chicken</span></div>
+<div class="cc" data-s><em>📞</em><div>Calling Reception…<small>In-app call · no airtime used</small></div></div>
+</div>
+<div class="inb"><span>Type a message…</span><span>🎙 ➤</span></div></div></div></div></div></div>
+<div class="bind rv"><i>🔒</i><div><h3>Every conversation stays with the bound guest.</h3><p>Chats, voice notes and calls are two-way between your hotel and the guest bound to that room. They aren’t shared with other guests, so each guest’s conversation stays theirs.</p></div></div></div></section>
 
 <!-- TOUR -->
 <section class="alt" id="tour"><div class="in"><div class="c"><div class="lbl">Inside the app</div><h2 class="ttl">Both sides, explained.</h2>
@@ -186,8 +236,8 @@ html{overflow-x:clip}
 <ol class="stp" id="stp"><li>Guest scans the room’s QR code</li><li>The hotel opens in the browser, no install</li><li>Guest taps what they need</li><li>Request is confirmed on the guest’s phone</li><li>Staff see it on the dashboard and respond</li></ol>
 <div class="sc2"><button id="rp">↻ Replay</button></div></div>
 <div class="ph sim" aria-label="Animated simulation of a guest request and the staff response"><div class="scr" id="scr">
-<div class="sa on" id="a1"><div class="sb"><span>5:38</span><span>4G ▮▮▮</span></div><div class="sh2">Scan QR Code</div><div class="hb">🏨 Current Hotel: First Coast Hotel LTD</div><div class="vf"><div class="fr"></div><div class="ln"></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 3h6v6H3zM15 3h6v6h-6zM3 15h6v6H3zM15 15h2v2h-2zM19 15h2v6h-4v-2M15 19h2"/></svg></div><div class="cp">Position QR code in frame</div><div class="rn">Room number…</div><div class="eb">Enter Room →</div></div>
-<div class="sa" id="a2"><div class="sb"><span>5:38</span><span>4G ▮▮▮</span></div><div class="wl"><div class="lg"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFA000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M8 14.5a4 4 0 0 1 8 0M7 14.5h10M12 8.5v1.2"/></svg></div><small>Welcome</small><h4>First Coast Hotel LTD</h4><div class="rp">Room <b>101</b></div><p>Your hotel session has started.</p></div>
+<div class="sa on" id="a1"><div class="sb"><span>5:38</span><span>4G ▮▮▮</span></div><div class="sh2">Scan QR Code</div><div class="hb">🏨 Current Hotel: Voddic Hotel Connect</div><div class="vf"><div class="fr"></div><div class="ln"></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 3h6v6H3zM15 3h6v6h-6zM3 15h6v6H3zM15 15h2v2h-2zM19 15h2v6h-4v-2M15 19h2"/></svg></div><div class="cp">Position QR code in frame</div><div class="rn">Room number…</div><div class="eb">Enter Room →</div></div>
+<div class="sa" id="a2"><div class="sb"><span>5:38</span><span>4G ▮▮▮</span></div><div class="wl"><div class="lg"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFA000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M8 14.5a4 4 0 0 1 8 0M7 14.5h10M12 8.5v1.2"/></svg></div><small>Welcome</small><h4>Voddic Hotel Connect</h4><div class="rp">Room <b>101</b></div><p>Your hotel session has started.</p></div>
 <div class="tl" id="tl"><div id="t1"><i>🚨</i>Emergency</div><div id="t2"><i>📋</i>Request</div><div><i>💬</i>Chat</div><div><i>📞</i>Call</div></div></div>
 <div class="sa ok" id="a3"><div class="sb" style="width:100%"><span>5:38</span><span>4G ▮▮▮</span></div><div class="ck" style="margin-top:46px">✓</div><h4 id="ch"></h4><p id="cp"></p></div>
 <div class="sa" id="a4"><div class="sb"><span>5:39</span><span>4G ▮▮▮</span></div><div class="sh2" style="font-family:var(--f);font-size:16px">Voddic Connect · Staff</div><div class="da" id="da"><b id="dh"></b><small id="ds"></small><br><span class="tg2" id="tg"></span></div><div class="ms"><div><b>2</b><small>VACANT ROOMS</small></div><div><b>1</b><small>EMERGENCY RESPONDER</small></div></div></div>
@@ -204,7 +254,7 @@ html{overflow-x:clip}
 <section><div class="in"><div class="c"><div class="lbl">Everything in one place</div><h2 class="ttl">Built for how hotels really run.</h2><p class="sub">Simple for guests. Practical for the team at reception.</p></div>
 <div class="grid">
 <div class="cd rv"><div class="ci" style="background:rgba(229,57,53,.14)">🚨</div><h3>Emergency alerts</h3><p>One button in the guest’s room page notifies your team. Staff can be marked as emergency responders.</p></div>
-<div class="cd rv"><div class="ci" style="background:rgba(255,160,0,.14)">📋</div><h3>Service requests &amp; chat</h3><p>Guests ask for what they need from their phone, and reach reception by chat or call without leaving the room.</p></div>
+<div class="cd rv"><div class="ci" style="background:rgba(255,160,0,.14)">📋</div><h3>Service requests</h3><p>Guests ask for what they need from their phone, and your team sees each request with the room number attached.</p></div>
 <div class="cd rv"><div class="ci" style="background:rgba(53,208,127,.14)">🛏️</div><h3>Room management</h3><p>Add rooms with floor, type and price. Availability shows to guests in the directory.</p></div>
 <div class="cd rv"><div class="ci">🔳</div><h3>Printable QR cards</h3><p>Generate, download and print a card for every room, branded with your hotel’s name.</p></div>
 <div class="cd rv"><div class="ci" style="background:rgba(255,160,0,.14)">👥</div><h3>Staff &amp; departments</h3><p>Organise your team by department and role, and keep a clear list of who is active.</p></div>
@@ -221,7 +271,7 @@ html{overflow-x:clip}
 <div class="cd rv"><div class="n">04</div><div class="ci">📲</div><h3>Guests scan and connect</h3><p>Guests scan the card and your team answers from the dashboard.</p></div></div>
 <p class="c" style="margin-top:34px"><a class="dl" data-link="register" href="https://connect.voddic.com.ng/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13M9 21v-6h6v6"/></svg>Register Your Hotel</a></p></div></section>
 
-<div class="strip" style="margin-top:80px"><div class="rv"><b>📱 No App Install</b><small>Works in the phone browser</small></div><div class="rv"><b>🔳 One QR Per Room</b><small>Printed and ready</small></div><div class="rv"><b>🚨 Emergency Ready</b><small>Responders on the dashboard</small></div><div class="rv"><b>🏨 Your Branding</b><small>Your hotel’s name on every card</small></div></div>
+<div class="strip" style="margin-top:80px"><div class="rv"><b>💬 Chat, Voice &amp; Calls</b><small>Two-way, with the bound guest</small></div><div class="rv"><b>📱 No App Install</b><small>Works in the phone browser</small></div><div class="rv"><b>🔳 One QR Per Room</b><small>Printed and ready</small></div><div class="rv"><b>🚨 Emergency Ready</b><small>Responders on the dashboard</small></div><div class="rv"><b>🏨 Your Branding</b><small>Your hotel’s name on every card</small></div></div>
 
 <!-- FAQ -->
 <section id="faq"><div class="in"><div class="c"><div class="lbl">Questions</div><h2 class="ttl">Quick answers.</h2></div>
@@ -229,6 +279,9 @@ html{overflow-x:clip}
 <details><summary>Do guests need to download an app?</summary><p>No. Guests scan the QR card in their room and Voddic Connect opens in the phone’s browser. No account is needed.</p></details>
 <details><summary>What if a guest can’t scan the QR code?</summary><p>The scan screen has an option to enter the room number instead, and each card also shows a web address guests can open.</p></details>
 <details><summary>How do hotels get their QR codes?</summary><p>After you add rooms, the QR Room Cards screen generates a card for every room. You can download or print them all at once.</p></details>
+<details><summary>Are in-app calls free for guests?</summary><p>Calls run inside the app, like a WhatsApp call, so they don’t use the guest’s airtime.</p></details>
+<details><summary>Who can see a guest’s chats and voice notes?</summary><p>Conversations stay between your hotel and the guest bound to that room. Other guests don’t see them.</p></details>
+<details><summary>Can guests order food from their room?</summary><p>Yes. Guests browse your menu on their phone and place an order, and your team receives it with the room number.</p></details>
 <details><summary>Can my staff respond to emergencies?</summary><p>Yes. When you add a staff member you can mark them as an emergency responder, and your dashboard shows emergencies as they come in.</p></details>
 <details><summary>I’m a guest. How do I find a hotel?</summary><p>Use the <a data-link="directory" href="https://connect.voddic.com.ng/" style="color:var(--amber);font-weight:700">guest directory</a> to search by hotel name or city, or tap Hotels Near Me.</p></details></div></div></section>
 
@@ -257,7 +310,7 @@ html{overflow-x:clip}
 /* ===== EDIT LINKS HERE ===== */
 var LINKS={
  directory:"https://connect.voddic.com.ng/",   /* guest hotel directory */
- register:"https://connect.voddic.com.ng/"     /* hotel sign-up page: replace with your registration URL */
+ register:"https://connect.voddic.com.ng/"     /* hotel sign-up page: replace with your b jregistration URL */
 };
 /* ===== END EDIT ===== */
 document.querySelectorAll("[data-link]").forEach(function(a){var u=LINKS[a.dataset.link];if(u&&/^https?:/.test(u)){a.href=u;if(a.dataset.link=="register"||a.dataset.link=="directory"){a.target="_blank";a.rel="noopener"}}});
@@ -285,8 +338,8 @@ document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});
 <script>
 /* ===== EDIT DEMO TEXT HERE ===== */
 var SIM={
- em:{tile:"t1",ch:"Hotel staff have been notified.",cp:"Please remain calm.<br>Help is on the way.",dh:"🚨 Emergency · Room 101",ds:"Just now · First Coast Hotel LTD",tg:"Accepted by Reception",cls:""},
- sv:{tile:"t2",ch:"Request sent",cp:"Reception has your request<br>and will get back to you shortly.",dh:"📋 Service request · Room 101",ds:"Just now · First Coast Hotel LTD",tg:"Accepted by Reception",cls:"sv"}};
+ em:{tile:"t1",ch:"Hotel staff have been notified.",cp:"Please remain calm.<br>Help is on the way.",dh:"🚨 Emergency · Room 101",ds:"Just now · Voddic Hotel Connect",tg:"Accepted by Reception",cls:""},
+ sv:{tile:"t2",ch:"Request sent",cp:"Reception has your request<br>and will get back to you shortly.",dh:"📋 Service request · Room 101",ds:"Just now · Voddic Hotel Connect",tg:"Accepted by Reception",cls:"sv"}};
 /* ===== END EDIT ===== */
 (function(){
 var run=0,mode="em",manual=false,seen=false;
@@ -313,7 +366,7 @@ new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting
 </script>
 <script>
 /* ===== EDIT EARLY-ACCESS FORM HERE ===== */
-var FORM_ENDPOINT="https://formspree.io/f/xnjepyyw";   /* put your real Formspree link here */
+var FORM_ENDPOINT="https://formspree.io/f/YOUR_FORM_ID";   /* put your real Formspree link here */
 /* ===== END EDIT ===== */
 (function(){
 var $=function(s){return document.querySelector(s)},md=$("#md"),ef=$("#ef"),last=null;
@@ -336,6 +389,19 @@ ef.reset()}
 catch(x){$("#efe").textContent="Something went wrong. Please check your connection and try again."}
 b.disabled=false;b.innerHTML="Request Early Access"});
 })();
+</script>
+<script>
+(function(){var v=document.getElementById("vid");if(!v||!("IntersectionObserver"in window)||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&e.intersectionRatio>=.6){var p=v.play();if(p&&p.catch)p.catch(function(){})}else if(!e.isIntersecting){v.pause()}})},{threshold:[0,.6]}).observe(v)})();
+</script>
+<script>
+(function(){var scr=document.getElementById("cs");if(!scr)return;var it=scr.querySelectorAll("[data-s]"),run=0,seen=false,rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+function w(ms){return new Promise(function(r){setTimeout(r,ms)})}
+if(rm){it.forEach(function(e){e.classList.add("on")});return}
+async function play(){var id=++run;it.forEach(function(e){e.classList.remove("on")});await w(700);
+for(var k=0;k<it.length;k++){if(id!=run)return;it[k].classList.add("on");await w(1500)}
+await w(3500);if(id==run)play()}
+new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){if(!seen){seen=true;play()}}else{run++;seen=false}})},{threshold:.3}).observe(scr)})();
 </script>
 </body>
 </html>
