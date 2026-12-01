@@ -97,37 +97,115 @@ var SEGS=[
 var TOPICS=[
 /* ================= OVERVIEW ================= */
 {id:"welcome",seg:"overview",group:"Getting Started",title:"Welcome to Voddic Connect",imgs:["guest-directory","dashboard"],
- intro:"Voddic Connect links your guests to your hotel’s services with a QR code in every room. Guests scan and connect from their phone browser, with no app to install. The platform has four parts. Choose the one you want to learn:<div class='cards'><a href='#/directory'><b>🔎 Live Guest Directory</b><span>Where all registered hotels are listed and the public can check room availability.</span></a><a href='#/scan'><b>📱 Guest Interface</b><span>What a logged-in guest uses to talk to the hotel.</span></a><a href='#/staff-intro'><b>🧑‍💼 Staff Dashboard</b><span>What hotel staff use to serve guests and respond.</span></a><a href='#/register'><b>🏨 Hotel Owner Dashboard</b><span>Where the owner sets up and runs the whole hotel.</span></a></div>",
- steps:["The hotel owner registers the hotel and sets it up in the <b>Hotel Owner Dashboard</b>.","The hotel appears in the <b>Live Guest Directory</b>, where the public can check room availability.","The owner adds staff, who use the <b>Staff Dashboard</b> every day.","A QR card is printed for every room.","Guests scan the card and use the <b>Guest Interface</b> to reach the hotel."],
+ intro:"Voddic Connect links your guests to your hotel’s services with a QR code in every room. Guests scan and connect from their phone browser, with no app to install. The platform has four parts. Choose the one you want to learn:<div class='cards'><a href='#/directory'><b>🔎 Live Guest Directory</b><span>Where all registered hotels are listed and people check room availability.</span></a><a href='#/scan'><b>📱 Guest Interface</b><span>What a logged-in guest uses to talk to the hotel.</span></a><a href='#/staff-intro'><b>🧑‍💼 Staff Dashboard</b><span>What hotel staff use to serve guests and respond.</span></a><a href='#/register'><b>🏨 Hotel Owner Dashboard</b><span>Where the owner sets up and runs the whole hotel.</span></a></div>",
+ steps:["The hotel owner registers the hotel and sets it up in the <b>Hotel Owner Dashboard</b>.","The hotel appears in the <b>Live Guest Directory</b>, where anyone can check room availability.","The owner adds staff, who use the <b>Staff Dashboard</b> every day.","A QR card is printed for every room.","Guests scan the card and use the <b>Guest Interface</b> to reach the hotel."],
  tip:"<b>Tip:</b> Setting up a hotel? Start with the Hotel Owner Dashboard and follow the pages from top to bottom.",video:V},
 
 /* ================= 1. LIVE GUEST DIRECTORY ================= */
-{id:"directory",seg:"directory",group:"Finding Hotels",title:"Find a hotel",imgs:["guest-directory"],
- intro:"The Live Guest Directory lists every hotel registered on Voddic Connect. Share this page with guests who want to find your hotel.",
- steps:["Open the Voddic Connect home page.","Tap <b>Hotels Near Me</b> to see hotels close to you, or type a name or city in the search box.","Each hotel card shows its photo, rating, city, address and how many rooms are available.","Use the <b>Rooms</b>, <b>Reviews</b> and <b>Scan</b> shortcuts at the bottom of a card."],
+{id:"directory",seg:"directory",group:"The Directory",title:"The public hotel directory",imgs:["guest-directory"],
+ intro:"The Live Guest Directory is the public list of every hotel on Voddic Connect. When you register, your hotel is included in the public directory, so anybody can find it and call for booking.",
+ steps:["Open the Voddic Connect home page.","At the top you see the <b>total number of hotels</b> in the directory and the <b>total rooms available</b> across them.","Each hotel appears as a card in the list below.","Hotel owners can tap <b>Register your hotel here</b> to join the directory."],
  tip:"",video:V},
-{id:"guest-rooms",seg:"directory",group:"Finding Hotels",title:"Check room availability and contact the hotel",imgs:["guest-rooms"],
- intro:"Anyone can check live availability and get in touch without leaving the page.",
- steps:["On a hotel card, tap <b>Rooms</b>.","The top of the window shows how many rooms are available out of the total.","Each room shows its number, type, number of guests, price and an <b>Available</b> badge.","Tap <b>Call Reception</b> to phone the hotel, or <b>Email Hotel</b> to send a message."],
- tip:"<b>Tip:</b> People see the phone number you saved in <a href='#/settings'>Hotel settings</a>.",video:V},
+{id:"dir-find",seg:"directory",group:"The Directory",title:"Search and find hotels near you",imgs:["directory-search"],
+ intro:"Guests can look for a hotel by name or city, or let their phone’s GPS find the hotels closest to them.",
+ steps:["Type a hotel’s name or a city in the <b>search box</b>.","Or tap <b>Hotels Near Me</b>. The directory uses the phone’s GPS to find hotels near you.","Allow location access if the phone asks."],
+ tip:"",video:V},
+{id:"dir-card",seg:"directory",group:"Hotel Details",title:"Hotel card and guest reviews",imgs:["directory-card"],
+ intro:"Each hotel’s card shows the details people need to choose a hotel.",
+ steps:["The card shows the hotel’s photo, rating, city and address.","It shows the <b>number of rooms</b> the hotel has.","<b>Hotel reviews</b>: guest reviews are displayed publicly, which works as a form of marketing for your hotel.","Use the <b>Rooms</b>, <b>Reviews</b> and <b>Scan</b> shortcuts at the bottom of the card."],
+ tip:"",video:V},
+{id:"guest-rooms",seg:"directory",group:"Hotel Details",title:"Available rooms",imgs:["guest-rooms"],
+ intro:"Anyone can check live room availability without leaving the page.",
+ steps:["On a hotel card, tap <b>Rooms</b>.","The top of the window shows how many rooms are available.","The list shows each available room’s <b>name</b>, <b>capacity</b> and <b>price</b>."],
+ tip:"<b>Tip:</b> Keep your room statuses accurate in the <a href='#/rooms'>Rooms</a> screen so this list stays correct.",video:V},
+{id:"dir-contact",seg:"directory",group:"Hotel Details",title:"Contact the hotel",imgs:["directory-contact"],
+ intro:"The directory gives direct contact to the hotel’s reception desk.",
+ steps:["Open a hotel’s <b>Rooms</b> window.","Tap <b>Call Reception</b> to phone the hotel’s reception desk directly.","Tap <b>Email Hotel</b> to email any hotel directly from the Voddic directory."],
+ tip:"<b>Tip:</b> People see the phone number and email you saved in <a href='#/settings'>Hotel settings</a>.",video:V},
 
 /* ================= 2. GUEST INTERFACE ================= */
 {id:"scan",seg:"guest",group:"Connecting",title:"Scan the QR code in the room",imgs:["guest-scan"],
  intro:"When a guest scans the card in their room, they connect to your hotel’s services.",
  steps:["Open the phone’s camera or tap <b>Scan</b> on the hotel’s card.","Allow camera access if the phone asks.","Position the QR code inside the frame on the screen.","The screen shows the current hotel at the top so the guest can confirm it’s the right one.","No camera? Type the room number into the box and tap <b>Enter Room</b>."],
  tip:"<b>See it:</b> an animated version is in the <a href='index.html#demo'>live demo</a> on the main page.",video:V},
+{id:"guest-bind",seg:"guest",group:"Connecting",title:"Log in and bind your device",imgs:["guest-bind"],
+ intro:"Staff activate your room when you check in. The details they enter work as your password when you bind your device.",
+ steps:["At check-in, give the reception your <b>name or phone number</b>.","Scan the QR code in your room.","When asked to bind your device, enter the same name or phone number as your password."],
+ tip:"<b>Tip:</b> Staff set this up in <a href='#/st-rooms'>Activate a room for a guest</a>.",video:V},
 {id:"help-scan",seg:"guest",group:"Connecting",title:"A guest can’t scan the code",imgs:["guest-scan"],
  intro:"Most scanning problems are quick to fix.",
  steps:["Ask the guest to allow camera access when the phone asks.","Make sure the whole QR code is inside the frame and the room is well lit.","Use the web address printed under the QR code on the card.","Or open the scan screen and type the room number, then tap <b>Enter Room</b>.","If it still doesn’t work, the guest can use <b>Call Reception</b> from the hotel’s card."],
  tip:"",video:V},
-{id:"guest-intro",seg:"guest",group:"Using the Hotel Services",title:"Guest interface modules",imgs:[],soon:true,
- intro:"This part will explain each screen a logged-in guest uses to interact with the hotel.",
- steps:[],tip:"",video:V},
+{id:"guest-home",seg:"guest",group:"Your Room Screen",title:"The guest home screen",imgs:["guest-home"],
+ intro:"Once connected, the guest sees one screen with everything about their stay.",
+ steps:["<b>Room number</b>: shows the room number you are occupying.","<b>Room name</b>: shows the name of the room you are occupying.","<b>Check-out time</b>: a countdown of the time remaining before check-out.","<b>Notification icon</b>: switch hotel notifications on or off.","<b>Chat</b>, <b>Call</b> and <b>Menu</b> buttons: reach the hotel and order food.","<b>Emergency button</b>: for an SOS in a life-threatening emergency."],
+ tip:"",video:V},
+{id:"gi-chat",seg:"guest",group:"Hotel Services",title:"Chat with a department",imgs:["guest-chat"],
+ intro:"Guests can chat with any department of the hotel, including by voice note.",
+ steps:["Tap the <b>Chat</b> button.","Choose the department you want to chat with.","Type your message, or send a <b>voice note</b>."],
+ tip:"<b>Staff side:</b> <a href='#/st-chat'>Chat</a>.",video:V},
+{id:"gi-calls",seg:"guest",group:"Hotel Services",title:"Call a department",imgs:["guest-calls"],
+ intro:"Guests can call any department in the hotel, with two ways to call.",
+ steps:["Tap the <b>Call</b> button and choose a department.","<b>In-app call</b>: needs no airtime, only data.","<b>Normal call</b>: a regular phone call to the department’s number."],
+ tip:"<b>Staff side:</b> <a href='#/st-calls'>Calls</a>.",video:V},
+{id:"gi-menu",seg:"guest",group:"Hotel Services",title:"Order food and drinks",imgs:["guest-menu"],
+ intro:"Guests order food and beverages from the hotel’s menu.",
+ steps:["Tap the <b>Menu</b> button.","Tap the food or drink you want, then tap <b>Order</b>.","Follow your order’s <b>status</b> at any time.","You can <b>cancel an order</b> before the staff confirm it."],
+ tip:"<b>Staff side:</b> <a href='#/st-orders'>Orders</a>.",video:V},
+{id:"gi-notifications",seg:"guest",group:"Safety and Alerts",title:"Notifications",imgs:["guest-notifications"],
+ intro:"Guests choose whether to receive push notifications from the hotel staff.",
+ steps:["Tap the <b>notification icon</b>.","Enable or disable push notifications from hotel staff."],
+ tip:"<b>Tip:</b> Guests who accept notifications become subscribers for your <a href='#/promotions'>promotional messages</a>.",video:V},
+{id:"gi-emergency",seg:"guest",group:"Safety and Alerts",title:"Emergency button",imgs:["guest-emergency"],
+ intro:"The Emergency button sends an SOS to the hotel. It is only for a life-threatening emergency.",
+ steps:["Press the <b>Emergency</b> button.","The emergency is sent to the hotel’s responders."],
+ tip:"<b>Hotel side:</b> emergency calls appear in <a href='#/emergencies'>Emergencies</a>.",video:V},
 
 /* ================= 3. STAFF DASHBOARD ================= */
-{id:"staff-intro",seg:"staff",group:"Staff Modules",title:"Staff dashboard modules",imgs:[],soon:true,
- intro:"This part will explain each screen hotel staff use to serve guests, answer requests and respond to emergencies.",
- steps:[],tip:"",video:V},
+{id:"staff-intro",seg:"staff",group:"Getting Started",title:"Staff dashboard overview",imgs:["staff-calls"],
+ intro:"The Staff Dashboard is where hotel staff serve guests every day. The top of the menu shows your hotel’s name and your department, and your name and Sign Out are at the bottom.",
+ steps:["Sign in with the staff account your hotel owner created for you.","The side menu has: <b>Rooms</b>, <b>Shift Calendar</b>, <b>Shift Management</b>, <b>Promotional Messages</b>, <b>Chat</b>, <b>Orders</b>, <b>Calls</b> and <b>My Notifications</b>.","Open <b>Rooms</b> when a guest checks in. Use <b>Chat</b>, <b>Orders</b> and <b>Calls</b> to answer guests during their stay.","Use <b>My Notifications</b> to choose which guest messages and orders alert you."],
+ tip:"<b>Tip:</b> The screens you can use depend on the permissions the hotel owner gives your role.",video:V},
+
+{id:"st-rooms",seg:"staff",group:"Rooms",title:"Activate a room for a guest",imgs:[],
+ intro:"Room management is where staff activate a room for a guest when they check in.",
+ steps:["Open <b>Rooms</b> from the menu.","Select the <b>room number</b>.","Set the guest’s <b>check-out date</b>.","Enter the guest’s details: their <b>name or phone number</b>.","Activate the room."],
+ tip:"<b>Important:</b> The guest’s name or phone number works as their password when they bind their device. Tell the guest exactly what you entered.",video:V},
+{id:"st-active-rooms",seg:"staff",group:"Rooms",title:"Active rooms",imgs:[],
+ intro:"Active rooms show a card for each guest currently staying in the hotel.",
+ steps:["Open <b>Rooms</b> and look at the active room cards.","Each card shows the guest’s name, the floor, the price, the capacity and the status.","It also shows the <b>time remaining</b> until the guest checks out.","Each card has a <b>Reset</b> button and a <b>Deactivate</b> button.","If a guest checks out earlier than the required time, tap <b>Deactivate</b> to end their stay."],
+ tip:"",video:V},
+
+{id:"st-shift-calendar",seg:"staff",group:"Shifts",title:"Shift calendar",imgs:[],
+ intro:"A calendar that lets you see, at once, the staff shifts under each department.",
+ steps:["Open <b>Shift Calendar</b> from the menu.","Look at the calendar to see who is working in each department and when."],
+ tip:"",video:V},
+{id:"st-shift-management",seg:"staff",group:"Shifts",title:"Shift management",imgs:[],
+ intro:"Add staff shifts under each department.",
+ steps:["Open <b>Shift Management</b> from the menu.","Tap the button to <b>add a shift</b>.","Select the <b>department</b> and the <b>staff member</b>.","Choose the <b>shift type</b> and the <b>date</b>.","Set the <b>start time</b> and <b>end time</b>, and give the shift a <b>title</b>.","Save it. The shift appears on the <a href='#/st-shift-calendar'>Shift Calendar</a>."],
+ tip:"",video:V},
+
+{id:"st-chat",seg:"staff",group:"Guest Requests",title:"Chat",imgs:[],
+ intro:"Chat with guests in real time. It works the same way as the hotel owner’s live chat, including voice notes and archived chats.",
+ steps:["Open <b>Chat</b> from the menu.","Search by room, guest or department to find a conversation.","Select a conversation to read messages and reply.","Finished chats move to the archive."],
+ tip:"<b>See also:</b> <a href='#/live-chat'>Live chat in the Hotel Owner Dashboard</a>.",video:V},
+{id:"st-orders",seg:"staff",group:"Guest Requests",title:"Orders",imgs:[],
+ intro:"Orders shows the incoming food and beverage orders from guests.",
+ steps:["Open <b>Orders</b> from the menu.","Select an order to see what the guest ordered.","Change the order’s status as you work on it: <b>Active</b>, <b>Pending</b>, <b>Confirmed</b>, <b>Preparing</b>, <b>Ready</b> or <b>Delivered</b>.","Use the same statuses to filter the list."],
+ tip:"",video:V},
+{id:"st-calls",seg:"staff",group:"Guest Requests",title:"Calls",imgs:["staff-calls"],
+ intro:"Manage incoming calls from guests and see how many you have handled.",
+ steps:["Open <b>Calls</b> from the menu.","The green bar shows <b>Notifications enabled</b>. Tap <b>Disable</b> to switch call notifications off, and tap again to switch them back on.","<b>Call Analytics</b> shows <b>Total Calls</b>, <b>Today</b>, <b>Missed</b> and <b>Avg Duration</b>.","<b>Call History</b> lists your calls. Tap <b>Refresh</b> to reload it."],
+ tip:"",video:V},
+
+{id:"st-promo",seg:"staff",group:"Messages and Alerts",title:"Promotional messages",imgs:[],
+ intro:"Create and send promotional messages to guests. It works the same way as it does for the hotel owner.",
+ steps:["Open <b>Promotional Messages</b> from the menu.","Create a message with a title, message, button text and button URL, and optionally an icon, an image and target rooms.","Send it now or schedule it for later."],
+ tip:"<b>See also:</b> <a href='#/promotions'>Promotional messages in the Hotel Owner Dashboard</a> for every field.",video:V},
+{id:"st-notifications",seg:"staff",group:"Messages and Alerts",title:"My notifications",imgs:["staff-notifications"],
+ intro:"Choose which departmental messages and orders from the guest side alert you.",
+ steps:["Open <b>My Notifications</b> from the menu.","Switch on <b>Receive ALL orders</b> if you want every new food order in the hotel to notify you.","In the <b>Department matrix</b>, toggle <b>Chat</b> and <b>Orders</b> for each department. Your own department is highlighted.","Tap <b>Save Changes</b>. Tap <b>Reload</b> to bring back your saved settings."],
+ tip:"",video:V},
 
 /* ================= 4. HOTEL OWNER DASHBOARD ================= */
 {id:"register",seg:"owner",group:"Getting Started",title:"Register your hotel",imgs:["guest-directory"],
@@ -204,6 +282,60 @@ var TOPICS=[
  tip:"",video:V}
 ];
 /* ===================== END OF TOPICS ===================== */
+/* ===================== VIDEO LINKS =====================
+   Paste the YouTube link between the empty quotes of the topic it belongs to.
+   Leave "" until the video is ready ("Video coming soon" shows). */
+var VIDEOS={
+/* --- Overview --- */
+ "welcome":"",   /* Welcome to Voddic Connect */
+/* --- Live Guest Directory --- */
+ "directory":"",   /* The public hotel directory */
+ "dir-find":"",   /* Search and find hotels near you */
+ "dir-card":"",   /* Hotel card and guest reviews */
+ "guest-rooms":"",   /* Available rooms */
+ "dir-contact":"",   /* Contact the hotel */
+/* --- Guest Interface --- */
+ "scan":"",   /* Scan the QR code in the room */
+ "guest-bind":"",   /* Log in and bind your device */
+ "help-scan":"",   /* A guest can’t scan the code */
+ "guest-home":"",   /* The guest home screen */
+ "gi-chat":"",   /* Chat with a department */
+ "gi-calls":"",   /* Call a department */
+ "gi-menu":"",   /* Order food and drinks */
+ "gi-notifications":"",   /* Notifications */
+ "gi-emergency":"",   /* Emergency button */
+/* --- Staff Dashboard --- */
+ "staff-intro":"",   /* Staff dashboard overview */
+ "st-rooms":"",   /* Activate a room for a guest */
+ "st-active-rooms":"",   /* Active rooms */
+ "st-shift-calendar":"",   /* Shift calendar */
+ "st-shift-management":"",   /* Shift management */
+ "st-chat":"",   /* Chat */
+ "st-orders":"",   /* Orders */
+ "st-calls":"",   /* Calls */
+ "st-promo":"",   /* Promotional messages */
+ "st-notifications":"",   /* My notifications */
+/* --- Hotel Owner Dashboard --- */
+ "register":"",   /* Register your hotel */
+ "dashboard":"",   /* Overview (dashboard tour) */
+ "rooms":"",   /* Rooms */
+ "menu":"",   /* Menu and food orders */
+ "emergencies":"",   /* Emergencies */
+ "live-chat":"",   /* Live chat */
+ "staff":"",   /* Staff management */
+ "departments-roles":"",   /* Departments and roles */
+ "permissions":"",   /* Permissions */
+ "promotions":"",   /* Promotional messages */
+ "qr-cards":"",   /* QR codes (room cards) */
+ "settings":"",   /* Hotel settings */
+ "finance":"",   /* Finance: payments and transactions */
+ "finance-food":"",   /* Food orders report */
+ "finance-calls":"",   /* Call history */
+ "finance-plan":"",   /* Revenue and subscription */
+ "help-support":"",   /* Getting more help */
+ "_end":""
+};
+TOPICS.forEach(function(t){if(VIDEOS[t.id])t.video=VIDEOS[t.id]});
 
 (function(){
 var $=function(s){return document.querySelector(s)};
